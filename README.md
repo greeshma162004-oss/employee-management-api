@@ -48,7 +48,7 @@ GET /
 GET /employees
 ```
 
-###GET Employee By ID
+### GET Employee By ID
  
 ```
 
@@ -87,7 +87,7 @@ PUT /employees/<id>
 DELETE /employees/<id>
 ```
 
-##Docker
+## Docker
 
 Build the image 
 
