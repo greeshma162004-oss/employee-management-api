@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "name": "Greeshma H",
+        "department": "Cloud"
+    },
+    {
+        "id": 2,
+        "name": "Rahul",
+        "department": "HR"
+    },
+    {
+        "id": 3,
+        "name": "Priya",
+        "department": "Finance"
+    },
+    {
+        "id": 4,
+        "name": "Arjun",
+        "department": "IT"
+    },
+    {
+        "id": 5,
+        "name": "Sneha",
+        "department": "Marketing"
+    },
+    {
+        "id": 6,
+        "name": "Amit",
+        "department": "DevOps"
+    }
+]
