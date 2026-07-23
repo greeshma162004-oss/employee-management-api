@@ -1,6 +1,9 @@
 # Employee Management REST API 
 
 A simple REST API build using Python and Flask to manage employee records.
+The Employee Management REST API is a backend application developed using **Python** and **Flask**. It provides RESTful APIs to manage employee recordsby performing  Create, Read, Update, and Delete (CRUD) operations.
+The Application is Containerized using **Docker**, allowing it to run consistently across different environments.The Docker image is published on Docker Hub,and the source code is avaliable on Github.
+
 
 ## Feature
 
